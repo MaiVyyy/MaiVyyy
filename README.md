@@ -58,7 +58,7 @@ I'm a final-year **Data Science** student at the University of Economics – The
   <tr>
     <td width="50%">
       <a href="https://github.com/MaiVyyy/Beanora-Ecommerce-Business-Analytics">
-        <img src="assets/beanora-dashboard.png" alt="Beanora dashboard preview" />
+        <img src="beanora-dashboard.png" alt="Beanora dashboard preview" />
       </a>
     </td>
     <td width="50%" valign="top">
