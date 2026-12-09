@@ -11,7 +11,7 @@
 </p>
 
 <p align="center">
-  <a href="https://public.tableau.com/DAN_LINK_TABLEAU_CUA_BAN">
+  <a href="https://public.tableau.com/app/profile/mai.vy1182/vizzes">
     <img src="https://img.shields.io/badge/TABLEAU-VIEW%20DASHBOARD-1F4E79?style=for-the-badge&logo=tableau&logoColor=white" />
   </a>
   <a href="mailto:41.mainguyentuongvy@gmail.com">
